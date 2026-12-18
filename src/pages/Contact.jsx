@@ -25,18 +25,22 @@ const Contact = () => {
     setIsLoading(true);
     setEnvelopeState('sending');
 
-    emailjs
-      .send(
-        import.meta.env.VITE_APP_EMAILJS_SERVICE_ID,
-        import.meta.env.VITE_APP_EMAILJS_TEMPLATE_ID,
-        {
-          from_name: form.name,
-          to_name: 'Sharujan',
-          from_email: form.email,
-          to_email: 'sharujan.sivanandam@ontariotechu.net',
-          message: form.message,
-        },
-        import.meta.env.VITE_APP_EMAILJS_PUBLIC_KEY
+    // EmailJS throws synchronously when a key is missing; run it inside a
+    // promise so that case reaches .catch instead of leaving the form stuck.
+    Promise.resolve()
+      .then(() =>
+        emailjs.send(
+          import.meta.env.VITE_APP_EMAILJS_SERVICE_ID,
+          import.meta.env.VITE_APP_EMAILJS_TEMPLATE_ID,
+          {
+            from_name: form.name,
+            to_name: 'Sharujan',
+            from_email: form.email,
+            to_email: 'sharujan.sivanandam@ontariotechu.net',
+            message: form.message,
+          },
+          import.meta.env.VITE_APP_EMAILJS_PUBLIC_KEY
+        )
       )
       .then(() => {
         setIsLoading(false);
