@@ -1,25 +1,21 @@
-import { Route, BrowserRouter as Router, Routes } from 'react-router-dom';
+import { Navigate, Route, BrowserRouter as Router, Routes } from 'react-router-dom';
 
-import Navbar from './components/Navbar';
-import Footer from './components/Footer';
-import { Home, About, Experience, Projects, Contact } from './pages';
+import { Home, Portfolio } from './pages';
 
-const App = () => {
-  return (
-    <main className="min-h-screen bg-ink-950">
-      <Router>
-        <Navbar />
-        <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/about" element={<About />} />
-          <Route path="/experience" element={<Experience />} />
-          <Route path="/projects" element={<Projects />} />
-          <Route path="/contact" element={<Contact />} />
-        </Routes>
-        <Footer />
-      </Router>
-    </main>
-  );
-};
+// Old page links land on the matching section of the list view.
+const legacy = ['about', 'experience', 'projects', 'contact'];
+
+const App = () => (
+  <Router>
+    <Routes>
+      <Route path="/" element={<Home />} />
+      <Route path="/portfolio" element={<Portfolio />} />
+      {legacy.map((id) => (
+        <Route key={id} path={`/${id}`} element={<Navigate to={{ pathname: '/portfolio', hash: `#${id}` }} replace />} />
+      ))}
+      <Route path="*" element={<Navigate to="/" replace />} />
+    </Routes>
+  </Router>
+);
 
 export default App;

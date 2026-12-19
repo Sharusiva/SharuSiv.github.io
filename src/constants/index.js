@@ -1,220 +1,9 @@
-import { meta, shopify, starbucks, tesla } from '../assets/images';
-import {
-  contact,
-  css,
-  git,
-  github,
-  html,
-  javascript,
-  linkedin,
-  mongodb,
-  mui,
-  nodejs,
-  react,
-  snapgram,
-  tailwindcss,
-  calculator,
-  typescript,
-  java,
-  python,
-  django,
-  linux,
-  car,
-  csharp,
-  c,
-  cplusplus,
-  dotnet,
-  express,
-  api,
-  php,
-  sql,
-  oracle,
-  sqlserver,
-  mysql,
-  threejs,
-  tensorflow,
-  azure,
-  azuredevops,
-  googlecloud,
-  powerbi,
-  agile,
-} from '../assets/icons';
+// Portfolio content. Everything here comes from the resume and LinkedIn profile.
 
-export const skills = [
-  {
-    imageUrl: css,
-    name: 'CSS',
-    type: 'Frontend',
-  },
-  {
-    imageUrl: git,
-    name: 'Git',
-    type: 'Version Control',
-  },
-  {
-    imageUrl: github,
-    name: 'GitHub',
-    type: 'Version Control',
-  },
-  {
-    imageUrl: html,
-    name: 'HTML',
-    type: 'Frontend',
-  },
-  {
-    imageUrl: javascript,
-    name: 'JavaScript',
-    type: 'Frontend',
-  },
-  {
-    imageUrl: mongodb,
-    name: 'MongoDB',
-    type: 'Database',
-  },
-  {
-    imageUrl: mui,
-    name: 'Material-UI',
-    type: 'Frontend',
-  },
-  {
-    imageUrl: nodejs,
-    name: 'Node.js',
-    type: 'Backend',
-  },
-  {
-    imageUrl: react,
-    name: 'React',
-    type: 'Frontend',
-  },
-  {
-    imageUrl: tailwindcss,
-    name: 'Tailwind CSS',
-    type: 'Frontend',
-  },
-  {
-    imageUrl: typescript,
-    name: 'TypeScript',
-    type: 'Frontend',
-  },
-  {
-    imageUrl: java,
-    name: 'Java',
-    type: 'Backend',
-  },
-  {
-    imageUrl: python,
-    name: 'Python',
-    type: 'Backend',
-  },
-  {
-    imageUrl: django,
-    name: 'Django',
-    type: 'Database',
-  },
-  {
-    imageUrl: linux,
-    name: 'Linux',
-    type: 'Operating System',
-  },
-  {
-    imageUrl: csharp,
-    name: 'C#',
-    type: 'Backend',
-  },
-  {
-    imageUrl: c,
-    name: 'C',
-    type: 'Language',
-  },
-  {
-    imageUrl: cplusplus,
-    name: 'C++',
-    type: 'Language',
-  },
-  {
-    imageUrl: dotnet,
-    name: 'ASP.NET',
-    type: 'Backend',
-  },
-  {
-    imageUrl: express,
-    name: 'Express.js',
-    type: 'Backend',
-  },
-  {
-    imageUrl: api,
-    name: 'REST APIs',
-    type: 'Backend',
-  },
-  {
-    imageUrl: php,
-    name: 'PHP',
-    type: 'Backend',
-  },
-  {
-    imageUrl: sql,
-    name: 'SQL',
-    type: 'Database',
-  },
-  {
-    imageUrl: oracle,
-    name: 'PL/SQL',
-    type: 'Database',
-  },
-  {
-    imageUrl: sqlserver,
-    name: 'SQL Server',
-    type: 'Database',
-  },
-  {
-    imageUrl: mysql,
-    name: 'MySQL',
-    type: 'Database',
-  },
-  {
-    imageUrl: threejs,
-    name: 'Three.js',
-    type: 'Frontend',
-  },
-  {
-    imageUrl: tensorflow,
-    name: 'TensorFlow',
-    type: 'AI',
-  },
-  {
-    imageUrl: azure,
-    name: 'Azure',
-    type: 'Cloud',
-  },
-  {
-    imageUrl: azuredevops,
-    name: 'Azure DevOps',
-    type: 'DevOps',
-  },
-  {
-    imageUrl: googlecloud,
-    name: 'Google Cloud',
-    type: 'Cloud',
-  },
-  {
-    imageUrl: powerbi,
-    name: 'Power BI',
-    type: 'Analytics',
-  },
-  {
-    imageUrl: agile,
-    name: 'Agile',
-    type: 'Process',
-  },
-];
-
-// Newest first. `initials` is shown in the timeline badge.
 export const experiences = [
   {
     title: 'Lead Systems Analyst',
     company_name: 'Ministry of Public and Business Service Delivery and Procurement',
-    initials: 'PB',
-    iconBg: '#1b2333',
     date: 'Jun 2026 - Present',
     meta: 'Contract, full-time · Oshawa, ON · On-site',
     points: [
@@ -228,8 +17,6 @@ export const experiences = [
   {
     title: 'Software Developer Intern',
     company_name: 'Riipen · FuturePath Program',
-    initials: 'RI',
-    iconBg: '#24203a',
     date: 'May 2026 - Aug 2026',
     meta: 'Internship · Remote · EMA Money nonprofit donation platform',
     points: [
@@ -243,8 +30,6 @@ export const experiences = [
   {
     title: 'Production Support Analyst',
     company_name: 'Ministry of Public and Business Service Delivery and Procurement',
-    initials: 'PB',
-    iconBg: '#1b2333',
     date: 'Sep 2024 - Jun 2026',
     meta: 'Contract, full-time · Oshawa, ON · On-site',
     points: [
@@ -257,8 +42,6 @@ export const experiences = [
   {
     title: 'AI Intern',
     company_name: 'Natural Experts',
-    initials: 'NE',
-    iconBg: '#1f2a26',
     date: 'Jan 2025 - Apr 2025',
     meta: 'Contract, part-time · Pickering, ON · Remote',
     points: [
@@ -273,8 +56,6 @@ export const experiences = [
   {
     title: 'Junior Developer / Junior Systems Analyst',
     company_name: 'Ministry of Public and Business Service Delivery and Procurement',
-    initials: 'PB',
-    iconBg: '#1b2333',
     date: 'Sep 2024 - Aug 2025',
     meta: 'Co-op · Hybrid',
     points: [
@@ -291,8 +72,6 @@ export const experiences = [
   {
     title: 'Software Developer Intern · Fault Detection',
     company_name: 'Brilliant Catalyst',
-    initials: 'BC',
-    iconBg: '#2e2118',
     date: 'Jan 2024 - Apr 2025',
     meta: 'Internship · Toronto, ON · Remote',
     points: [
@@ -306,8 +85,6 @@ export const experiences = [
   {
     title: 'Software Developer Intern · WIL Program',
     company_name: 'Brilliant Catalyst',
-    initials: 'BC',
-    iconBg: '#2e2118',
     date: 'Dec 2023 - Apr 2024',
     meta: 'Contract, full-time · Oshawa, ON',
     points: [
@@ -321,7 +98,6 @@ export const experiences = [
 export const education = {
   degree: 'Bachelor of Engineering (Honours), Software Engineering',
   school: 'Ontario Tech University',
-  date: 'Expected June 2027',
   coursework: [
     'Data Structures & Algorithms',
     'Design and Analysis of Algorithms',
@@ -337,28 +113,8 @@ export const education = {
   ],
 };
 
-export const socialLinks = [
-  {
-    name: 'Contact',
-    iconUrl: contact,
-    link: '/contact',
-  },
-  {
-    name: 'GitHub',
-    iconUrl: github,
-    link: 'https://github.com/SharuSiv',
-  },
-  {
-    name: 'LinkedIn',
-    iconUrl: linkedin,
-    link: 'https://www.linkedin.com/in/sharujan-sivanandam/',
-  },
-];
-
 export const projects = [
   {
-    iconUrl: linkedin,
-    theme: 'btn-back-blue',
     name: 'Ascend Together',
     award: 'Digital Innovation Case Competition · Top 7 finalist',
     description:
@@ -368,8 +124,6 @@ export const projects = [
     linkText: 'Open the app',
   },
   {
-    iconUrl: react,
-    theme: 'btn-back-green',
     name: 'NoteEase',
     award: 'GDSC Hacks 2024 · AI in Education Award',
     description:
@@ -380,47 +134,37 @@ export const projects = [
     repo: 'https://github.com/SharuSiv/GDSC_Hacks2024',
   },
   {
-    iconUrl: linux,
-    theme: 'btn-back-pink',
     name: 'Rental Housing Management System',
     description:
       'LAMP-stack system for managing rental housing. Designed the architecture, ERD schema, normalization strategy, and PHP module specs, then built the backend data flows, SQL views, and reporting dashboards.',
     tags: ['Linux', 'Apache', 'MySQL', 'PHP'],
   },
   {
-    iconUrl: car,
-    theme: 'btn-back-red',
-    name: '3D Portfolio Walkthrough',
+    name: '3D Portfolio: Toronto',
     description:
-      'This site. An interactive 3D tour built with React Three Fiber: a procedurally modelled Nissan Kicks drives around a laptop and stops at each section, with hold-to-drive controls, animated camera work, and a live-typing laptop screen.',
-    tags: ['React', 'Three.js', 'React Three Fiber', 'Tailwind CSS'],
-    link: 'https://github.com/SharuSiv/SharuSiv.github.io',
+      'This site. A procedurally built Toronto hillside in React Three Fiber: one road curve drives the terrain grading, sidewalks, street furniture and the car, and the page scroll maps to the car\'s position along it. A procedurally modelled Nissan Kicks climbs from the Harbourfront to the CN Tower.',
+    tags: ['React', 'Three.js', 'React Three Fiber', 'GLSL', 'Tailwind CSS'],
+    repo: 'https://github.com/Sharusiva/SharuSiv.github.io',
   },
   {
-    iconUrl: python,
-    theme: 'btn-back-blue',
     name: 'Harvard CS50 AI Projects',
     description:
       'Projects from Harvard\'s CS50 Introduction to AI with Python, including Degrees, which finds the shortest connection between two actors with breadth-first search, and an unbeatable Tic-Tac-Toe bot using adversarial minimax search.',
     tags: ['Python', 'Search algorithms', 'Minimax'],
-    link: 'https://github.com/SharuSiv/HarvardCS50AI',
+    repo: 'https://github.com/SharuSiv/HarvardCS50AI',
   },
   {
-    iconUrl: snapgram,
-    theme: 'btn-back-red',
     name: 'Python Automated Instagram Bot',
     description:
-      'Built an automated instagram bot that automatically replies to messages and follows user given an account, and a set of messages.',
+      'Automated Instagram bot that replies to messages and follows users for a given account and set of messages.',
     tags: ['Python', 'Selenium'],
-    link: 'https://github.com/SharuSiv/SeleniumAutomatedInstaBot',
+    repo: 'https://github.com/SharuSiv/SeleniumAutomatedInstaBot',
   },
   {
-    iconUrl: calculator,
-    theme: 'btn-back-pink',
     name: 'Number Systems Programmer Calculator',
     description:
-      'A Number Systems Converter Calculator. Can interchangeably convert Binary, Hexadecimal, Octal, and Decimal Numbers.',
+      'Programmer calculator that converts between binary, hexadecimal, octal and decimal.',
     tags: ['C++'],
-    link: 'https://github.com/SharuSiv/c--programming-calculator',
+    repo: 'https://github.com/SharuSiv/c--programming-calculator',
   },
 ];
