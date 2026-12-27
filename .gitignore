@@ -25,3 +25,7 @@ dist-ssr
 
 # Personal documents stay out of the repo
 *.pdf
+
+# Local secrets (EmailJS keys etc.)
+.env
+.env.*

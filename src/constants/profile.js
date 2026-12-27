@@ -13,7 +13,7 @@ export const profile = {
   ],
   email: 'sharujan.sivanandam@ontariotechu.net',
   linkedin: 'https://www.linkedin.com/in/sharujan-sivanandam/',
-  github: 'https://github.com/SharuSiv',
+  github: 'https://github.com/Sharusiva',
   // Set VITE_RESUME_URL (e.g. a shared Drive link) to show resume buttons.
   resume: import.meta.env.VITE_RESUME_URL || '',
 };

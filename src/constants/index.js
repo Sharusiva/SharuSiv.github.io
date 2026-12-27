@@ -105,11 +105,17 @@ export const education = {
     'Operating Systems',
     'Systems Programming',
     'Computer Networks',
+    'Distributed Systems',
+    'Cloud Computing',
+    'Computer Security',
     'Data Management Systems',
     'Software Quality',
+    'UI/UX Design',
     'Software Project Management',
     'Intro to AI Systems',
     'Digital Systems',
+    'Embedded Systems',
+    'Modelling & Simulation',
   ],
 };
 
@@ -131,7 +137,7 @@ export const projects = [
     tags: ['MERN', 'Gemini API', 'TensorFlow', 'Speech-to-text'],
     link: 'https://shorturl.at/ZEsiU',
     linkText: 'Project details',
-    repo: 'https://github.com/SharuSiv/GDSC_Hacks2024',
+    repo: 'https://github.com/Sharusiva/GDSC_Hacks2024',
   },
   {
     name: 'Rental Housing Management System',
@@ -158,7 +164,7 @@ export const projects = [
     description:
       'Automated Instagram bot that replies to messages and follows users for a given account and set of messages.',
     tags: ['Python', 'Selenium'],
-    repo: 'https://github.com/SharuSiv/SeleniumAutomatedInstaBot',
+    repo: 'https://github.com/Sharusiva/SeleniumAutomatedInstaBot',
   },
   {
     name: 'Number Systems Programmer Calculator',
