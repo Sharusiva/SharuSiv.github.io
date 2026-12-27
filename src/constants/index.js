@@ -130,6 +130,13 @@ export const projects = [
     linkText: 'Open the app',
   },
   {
+    name: 'Multiroom Music Hub',
+    description:
+      'Distributed music player with private listening rooms: every device in a room plays the same song in sync. Three identical Flask servers sit behind an NGINX load balancer and share state through PostgreSQL and Redis, so any server can fail without the music stopping. Uses Cristian\'s algorithm for clock sync, Redis pub/sub between servers, and row locks to order playback commands.',
+    tags: ['Python', 'Flask', 'Socket.IO', 'React', 'NGINX', 'PostgreSQL', 'Redis', 'Docker'],
+    repo: 'https://github.com/Sharusiva/MultiroomMusicHub',
+  },
+  {
     name: 'NoteEase',
     award: 'GDSC Hacks 2024 · AI in Education Award',
     description:
@@ -140,10 +147,32 @@ export const projects = [
     repo: 'https://github.com/Sharusiva/GDSC_Hacks2024',
   },
   {
+    name: 'Navara AI',
+    description:
+      'Clinical referral assistant built with two teammates. Handles structured patient intake, predicts a likely condition with a trained model, maps it to the right specialist, and generates a FHIR-compliant referral.',
+    tags: ['Python', 'Streamlit', 'Machine learning', 'SQLAlchemy', 'FHIR'],
+    repo: 'https://github.com/Sharusiva/NavaraAI',
+  },
+  {
     name: 'Rental Housing Management System',
     description:
       'LAMP-stack system for managing rental housing. Designed the architecture, ERD schema, normalization strategy, and PHP module specs, then built the backend data flows, SQL views, and reporting dashboards.',
     tags: ['Linux', 'Apache', 'MySQL', 'PHP'],
+    repo: 'https://github.com/Sharusiva/rental_management_app',
+  },
+  {
+    name: 'Rental Marketplace (Android)',
+    description:
+      'Android app for listing and finding rentals. Landlords add and edit properties; renters search listings, see nearby listings on a Google Map using their location, and message landlords in an in-app inbox.',
+    tags: ['Kotlin', 'Android', 'Google Maps', 'SQLite'],
+    repo: 'https://github.com/Sharusiva/RentalMarketplace',
+  },
+  {
+    name: 'Battery Health Prediction',
+    description:
+      'Predicts the State of Health of lithium-ion battery packs from the voltages of their 21 cells using linear regression, then flags each pack as healthy or problematic against a threshold. Evaluated with regression metrics and a confusion matrix.',
+    tags: ['Python', 'scikit-learn', 'pandas', 'Jupyter'],
+    repo: 'https://github.com/Sharusiva/SOHBatteryBot',
   },
   {
     name: '3D Portfolio: Toronto',
@@ -151,13 +180,6 @@ export const projects = [
       'This site. A procedurally built Toronto hillside in React Three Fiber: one road curve drives the terrain grading, sidewalks, street furniture and the car, and the page scroll maps to the car\'s position along it. A procedurally modelled Nissan Kicks climbs from the Harbourfront to the CN Tower.',
     tags: ['React', 'Three.js', 'React Three Fiber', 'GLSL', 'Tailwind CSS'],
     repo: 'https://github.com/Sharusiva/SharuSiv.github.io',
-  },
-  {
-    name: 'Harvard CS50 AI Projects',
-    description:
-      'Projects from Harvard\'s CS50 Introduction to AI with Python, including Degrees, which finds the shortest connection between two actors with breadth-first search, and an unbeatable Tic-Tac-Toe bot using adversarial minimax search.',
-    tags: ['Python', 'Search algorithms', 'Minimax'],
-    repo: 'https://github.com/SharuSiv/HarvardCS50AI',
   },
   {
     name: 'Python Automated Instagram Bot',
@@ -171,6 +193,6 @@ export const projects = [
     description:
       'Programmer calculator that converts between binary, hexadecimal, octal and decimal.',
     tags: ['C++'],
-    repo: 'https://github.com/SharuSiv/c--programming-calculator',
+    repo: 'https://github.com/Sharusiva/c-programming-calculator',
   },
 ];
