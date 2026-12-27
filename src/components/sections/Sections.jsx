@@ -204,7 +204,7 @@ export const Contact = () => (
       {[
         ['Email', <a key="e" className="link" href={`mailto:${profile.email}`}>{profile.email}</a>],
         ['LinkedIn', <External key="l" href={profile.linkedin}>sharujan-sivanandam ↗</External>],
-        ['GitHub', <External key="g" href={profile.github}>SharuSiv ↗</External>],
+        ['GitHub', <External key="g" href={profile.github}>SharuSiva ↗</External>],
         profile.resume && ['Resume', <External key="r" href={profile.resume}>View resume ↗</External>],
       ].filter(Boolean).map(([k, v]) => (
         <div key={k} className="flex items-baseline gap-4 border-t border-charcoal/10 py-2.5">
